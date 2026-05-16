@@ -151,7 +151,7 @@ else:
 Run via: `/usr/local/lib/hermes-agent/venv/bin/python3 /path/to/script.py`
 
 **Important**: Extract `<DOC_TOKEN>` from the Feishu URL:
-- `https://xxx.feishu.cn/docx/SAa5dqymcoztevxLfCrcqQ3unyf` → token is `SAa5dqymcoztevxLfCrcqQ3unyf`
+- `https://xxx.feishu.cn/docx/<DOC_TOKEN>` → token is `<DOC_TOKEN>`
 
 ## Comment Access Rules
 

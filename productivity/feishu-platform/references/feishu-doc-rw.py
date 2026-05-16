@@ -17,11 +17,11 @@ with open('/root/.hermes/.env') as f:
 
 # 创建client
 client = lark.Client.builder() \
-    .app_id('cli_a930f98889b81cb5') \
+    .app_id('<APP_ID>') \
     .app_secret(app_secret) \
     .build()
 
-doc_id = 'SAa5dqymcoztevxLfCrcqQ3unyf'
+doc_id = '<DOC_TOKEN>'
 
 def make_text_block(text):
     """创建文本段落block"""

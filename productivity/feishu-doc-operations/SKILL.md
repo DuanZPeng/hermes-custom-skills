@@ -58,7 +58,7 @@ if response.success():
     content = response.data.content  # Plain text content
 ```
 
-**Extract DOC_TOKEN from URL:** `https://*.feishu.cn/docx/SAa5dqymcoztevxLfCrcqQ3unyf` → token is `SAa5dqymcoztevxLfCrcqQ3unyf`
+**Extract DOC_TOKEN from URL:** `https://*.feishu.cn/docx/<DOC_TOKEN>` → token is `<DOC_TOKEN>`
 
 ### Method 3: Get Document Metadata
 

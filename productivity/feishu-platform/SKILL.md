@@ -62,7 +62,7 @@ with open('/root/.hermes/.env') as f:
             break
 
 client = lark.Client.builder() \
-    .app_id('cli_a930f98889b81cb5') \
+    .app_id('<APP_ID>') \
     .app_secret(app_secret) \
     .build()
 

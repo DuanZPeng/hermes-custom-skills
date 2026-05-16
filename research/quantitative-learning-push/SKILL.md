@@ -48,7 +48,7 @@ platforms: [linux, macos, windows]
 ```markdown
 你是一个量化金融学习助手。请执行以下步骤：
 
-1. 读取飞书文档 SAa5dqymcoztevxLfCrcqQ3unyf（使用 feishu_doc_read 工具），这是一份60天量化金融学习笔记。
+1. 读取飞书文档 <DOC_TOKEN>（使用 feishu_doc_read 工具），这是一份60天量化金融学习笔记。
 
 2. 根据当前日期，计算今天是第几天（课程从2026年5月4日开始）。公式：Day = 当前日期 - 2026年5月4日 + 1
 
@@ -69,7 +69,7 @@ platforms: [linux, macos, windows]
    - 使用 > 引用块做重要提示
    - 将表格内容转换为列表格式展示
 
-6. 推送完成后，自动将内容追加到飞书文档 SAa5dqymcoztevxLfCrcqQ3unyf（使用 lark API 写入）。
+6. 推送完成后，自动将内容追加到飞书文档 <DOC_TOKEN>（使用 lark API 写入）。
 
 7. 如果当前天数超过文档已有内容，告知用户"今日为复习日"，并从已有内容中随机选择一个主题进行复习回顾。
 

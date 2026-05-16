@@ -16,7 +16,7 @@ def get_client():
                 break
     
     return lark.Client.builder() \
-        .app_id('cli_a930f98889b81cb5') \
+        .app_id('<APP_ID>') \
         .app_secret(app_secret) \
         .build()
 
@@ -67,7 +67,7 @@ def append_blocks(client, doc_id, blocks):
         raise Exception(f"写入失败: {response.code} {response.msg}")
 
 if __name__ == '__main__':
-    doc_id = 'SAa5dqymcoztevxLfCrcqQ3unyf'
+    doc_id = '<DOC_TOKEN>'
     client = get_client()
     
     # 读取文档
